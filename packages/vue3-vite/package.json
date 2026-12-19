@@ -32,7 +32,7 @@
     "@vitest/coverage-v8": "5.1.1",
     "@vue/test-utils": "2.6.0",
     "@vue/tsconfig": "0.9.1",
-    "jsdom": "31.0.1",
+    "jsdom": "31.2.0",
     "sass": "1.108.2",
     "sass-loader": "17.1.0",
     "typescript": "7.0.2",
