@@ -34,7 +34,7 @@
     "@vue/tsconfig": "0.9.1",
     "jsdom": "31.3.0",
     "sass": "2.1.0",
-    "sass-loader": "17.1.0",
+    "sass-loader": "17.2.0",
     "typescript": "7.0.2",
     "vite": "8.4.0",
     "vite-plugin-vuetify": "2.1.3",
